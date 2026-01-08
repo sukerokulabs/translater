@@ -107,7 +107,7 @@ export function useProjects(): UseProjectsReturn {
     } else {
       localStorage.removeItem('translater-active-project')
     }
-  }, [activeProject?.id])
+  }, [activeProject])
 
   const createProject = useCallback((
     name: string,

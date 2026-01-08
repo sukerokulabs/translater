@@ -135,12 +135,12 @@ export function CompareView({
     )
   }, [baseFile, targetFile, baseData, targetData])
 
-  // Check if filter is a flag type
-  const flagTypes = FLAG_CONFIGS.map(c => c.type)
-  const isFlagTypeFilter = (f: FilterType): f is FlagType => flagTypes.includes(f as FlagType)
-
   const filteredKeys = useMemo(() => {
     if (!comparison) return []
+
+    // Check if filter is a flag type
+    const flagTypes = FLAG_CONFIGS.map(c => c.type)
+    const isFlagTypeFilter = (f: FilterType): f is FlagType => flagTypes.includes(f as FlagType)
 
     let keys = comparison.keys
 
