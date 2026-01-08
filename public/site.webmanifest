@@ -1,0 +1,17 @@
+{
+  "name": "TransLater",
+  "short_name": "TransLater",
+  "description": "Compare locale files, track missing translations, and manage i18n progress.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f12",
+  "theme_color": "#0f0f12",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

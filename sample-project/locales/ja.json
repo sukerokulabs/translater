@@ -1,0 +1,62 @@
+{
+  "common": {
+    "buttons": {
+      "submit": "送信",
+      "cancel": "キャンセル",
+      "save": "保存",
+      "delete": "削除",
+      "edit": "編集"
+    },
+    "labels": {
+      "email": "メールアドレス",
+      "password": "パスワード"
+    },
+    "messages": {
+      "loading": "読み込み中...",
+      "error": "Something went wrong",
+      "success": "操作が完了しました"
+    }
+  },
+  "pages": {
+    "home": {
+      "title": "アプリへようこそ",
+      "subtitle": "最高のアプリです",
+      "description": "Get started by creating an account or signing in.",
+      "features": {
+        "fast": "超高速パフォーマンス",
+        "secure": "銀行レベルのセキュリティ"
+      }
+    },
+    "login": {
+      "title": "ログイン",
+      "subtitle": "おかえりなさい！",
+      "forgotPassword": "パスワードをお忘れですか？",
+      "noAccount": "アカウントをお持ちでない方"
+    },
+    "dashboard": {
+      "title": "ダッシュボード",
+      "welcome": "こんにちは、{{name}}さん！",
+      "stats": {
+        "visitors": "総訪問者数"
+      }
+    },
+    "settings": {
+      "title": "設定",
+      "profile": "プロフィール設定"
+    },
+    "errors": {
+      "404": {
+        "title": "ページが見つかりません",
+        "message": "お探しのページは存在しません。"
+      }
+    }
+  },
+  "validation": {
+    "required": "この項目は必須です",
+    "email": "有効なメールアドレスを入力してください"
+  },
+  "legacy": {
+    "oldFeature": "この機能は古いです",
+    "deprecated": "非推奨の機能"
+  }
+}

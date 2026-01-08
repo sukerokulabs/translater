@@ -1,0 +1,63 @@
+# TransLater
+
+> i18n Translation Tracking Tool
+
+## About
+
+TransLater is a free, open-source tool that helps developers track their i18n translation progress. It compares locale files side-by-side, identifies missing translations, and allows inline editing - all running entirely in the browser with no data uploaded.
+
+## Website
+
+https://translater.sukerokulabs.com
+
+## Features
+
+- Direct folder access via File System Access API
+- Side-by-side locale comparison (e.g., en.json vs ja.json)
+- Missing, translated, and extra key detection
+- Inline editing with auto-save to localStorage
+- Flag system for marking translations needing review
+- Export missing keys, flagged items, or complete locale files
+- Progress tracking with visual indicators
+- Dark and light theme support
+- Works with flat and nested JSON locale files
+
+## Tech Stack
+
+- React 18
+- TypeScript
+- Vite
+- File System Access API (Chrome/Edge only)
+
+## Supported Locale Paths
+
+TransLater automatically scans for locale files in:
+- /locales
+- /locale
+- /i18n
+- /public/locales
+- /src/locales
+- /src/i18n
+
+## Browser Support
+
+- Chrome 86+
+- Edge 86+
+- Opera 72+
+- Firefox and Safari are not supported (File System Access API not available)
+
+## Links
+
+- Website: https://translater.sukerokulabs.com
+- GitHub: https://github.com/sukerokulabs/translater
+- X (Twitter): https://x.com/sukerokulabs
+- Company: https://www.sukerokulabs.com
+- Support: https://buymeacoffee.com/sukerokulabs
+
+## License
+
+MIT
+
+## Author
+
+SukerokuLabs, Japan

@@ -1,0 +1,86 @@
+{
+  "common": {
+    "buttons": {
+      "submit": "Submit",
+      "cancel": "Cancel",
+      "save": "Save",
+      "delete": "Delete",
+      "edit": "Edit",
+      "back": "Go Back",
+      "next": "Next",
+      "previous": "Previous"
+    },
+    "labels": {
+      "email": "Email Address",
+      "password": "Password",
+      "username": "Username",
+      "phone": "Phone Number"
+    },
+    "messages": {
+      "loading": "Loading...",
+      "error": "Something went wrong",
+      "success": "Operation completed successfully",
+      "confirm": "Are you sure?"
+    }
+  },
+  "pages": {
+    "home": {
+      "title": "Welcome to Our App",
+      "subtitle": "The best app you'll ever use",
+      "description": "Get started by creating an account or signing in.",
+      "features": {
+        "fast": "Lightning fast performance",
+        "secure": "Bank-level security",
+        "easy": "Easy to use interface"
+      }
+    },
+    "login": {
+      "title": "Sign In",
+      "subtitle": "Welcome back!",
+      "forgotPassword": "Forgot your password?",
+      "noAccount": "Don't have an account?",
+      "signUp": "Sign up here",
+      "rememberMe": "Remember me"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "welcome": "Hello, {{name}}!",
+      "stats": {
+        "visitors": "Total Visitors",
+        "sales": "Total Sales",
+        "revenue": "Revenue"
+      },
+      "recentActivity": "Recent Activity",
+      "viewAll": "View All"
+    },
+    "settings": {
+      "title": "Settings",
+      "profile": "Profile Settings",
+      "notifications": "Notification Preferences",
+      "privacy": "Privacy Settings",
+      "language": "Language",
+      "theme": "Theme",
+      "darkMode": "Dark Mode",
+      "lightMode": "Light Mode"
+    },
+    "errors": {
+      "404": {
+        "title": "Page Not Found",
+        "message": "The page you're looking for doesn't exist.",
+        "goHome": "Go to Homepage"
+      },
+      "500": {
+        "title": "Server Error",
+        "message": "Something went wrong on our end.",
+        "tryAgain": "Try Again"
+      }
+    }
+  },
+  "validation": {
+    "required": "This field is required",
+    "email": "Please enter a valid email address",
+    "minLength": "Must be at least {{min}} characters",
+    "maxLength": "Must be no more than {{max}} characters",
+    "passwordMatch": "Passwords do not match"
+  }
+}

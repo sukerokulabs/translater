@@ -1,0 +1,12 @@
+# robots.txt for TransLater
+# https://translater.sukerokulabs.com
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://translater.sukerokulabs.com/sitemap.xml
+
+# LLMs
+# See https://llmstxt.org for more information
+LLMsTxt: https://translater.sukerokulabs.com/llms.txt
