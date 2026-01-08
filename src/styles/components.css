@@ -4,6 +4,71 @@
    ======================================== */
 
 /* ========================================
+   MOBILE WARNING BANNER
+   ======================================== */
+
+.mobile-warning {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: linear-gradient(135deg, var(--accent-coral) 0%, #ff6b8a 100%);
+  padding: var(--space-sm) var(--space-md);
+  animation: slideUpBanner 0.3s ease;
+}
+
+@keyframes slideUpBanner {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.mobile-warning-content {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.mobile-warning-icon {
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.mobile-warning-content p {
+  flex: 1;
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: white;
+}
+
+.mobile-warning-close {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 50%;
+  color: white;
+  font-size: 1.25rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+.mobile-warning-close:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* ========================================
    LANDING PAGE
    ======================================== */
 

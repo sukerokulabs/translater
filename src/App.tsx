@@ -5,6 +5,7 @@ import { CompareView } from './components/CompareView'
 import { ProjectSelector } from './components/ProjectSelector'
 import { ProjectNameModal } from './components/ProjectNameModal'
 import { ProjectSettingsModal } from './components/ProjectSettingsModal'
+import { MobileWarning } from './components/MobileWarning'
 import { useFileSystem } from './hooks/useFileSystem'
 import { useProjects } from './hooks/useProjects'
 import { useTheme } from './hooks/useTheme'
@@ -166,7 +167,12 @@ function App() {
   }
 
   if (showLanding) {
-    return <LandingPage onGetStarted={() => setShowLanding(false)} />
+    return (
+      <>
+        <LandingPage onGetStarted={() => setShowLanding(false)} />
+        <MobileWarning />
+      </>
+    )
   }
 
   return (
@@ -259,6 +265,8 @@ function App() {
           onClose={() => setShowSettingsModal(false)}
         />
       )}
+
+      <MobileWarning />
     </div>
   )
 }
