@@ -19,7 +19,6 @@ export function LandingPage({ onGetStarted }: LandingPageProps) {
           <a href="#faq">FAQ</a>
           <a href="https://github.com/sukerokulabs/translater" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href="https://x.com/sukerokulabs" target="_blank" rel="noopener noreferrer">X</a>
-          <a href="https://buymeacoffee.com/sukerokulabs" target="_blank" rel="noopener noreferrer" className="nav-coffee">Buy me a coffee</a>
         </nav>
       </header>
 
@@ -269,9 +268,6 @@ export function LandingPage({ onGetStarted }: LandingPageProps) {
         <p className="footer-credit">
           Made with love from <a href="https://www.sukerokulabs.com/" target="_blank" rel="noopener noreferrer">SukerokuLabs</a> Japan
         </p>
-        <a href="https://buymeacoffee.com/sukerokulabs" target="_blank" rel="noopener noreferrer" className="footer-coffee">
-          <span className="coffee-icon">☕</span> Buy me a coffee
-        </a>
       </footer>
     </div>
   )

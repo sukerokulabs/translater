@@ -44,3 +44,4 @@ coverage/
 
 # Sample project (for local testing only)
 docs/
+.playwright-mcp

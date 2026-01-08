@@ -7,9 +7,10 @@ interface FolderPickerProps {
   isLoading: boolean
   existingProjects?: ProjectMeta[]
   onOpenProject?: (projectId: string) => void
+  isFileSystemSupported?: boolean
 }
 
-export function FolderPicker({ onSelect, onFileUpload, isLoading, existingProjects = [], onOpenProject }: FolderPickerProps) {
+export function FolderPicker({ onSelect, onFileUpload, isLoading, existingProjects = [], onOpenProject, isFileSystemSupported = true }: FolderPickerProps) {
   const fileInputRef = useRef<HTMLInputElement>(null)
   const hasExistingProjects = existingProjects.length > 0
 
@@ -76,39 +77,45 @@ export function FolderPicker({ onSelect, onFileUpload, isLoading, existingProjec
 
         <h2>{hasExistingProjects ? 'Start New Project' : 'Select Your Project'}</h2>
         <p className="description">
-          {hasExistingProjects
-            ? 'Create a new project from a folder or JSON file'
-            : 'Choose your project folder and TransLater will find your locale files automatically.'}
+          {!isFileSystemSupported
+            ? 'Upload your locale JSON files to get started'
+            : hasExistingProjects
+              ? 'Create a new project from a folder or JSON file'
+              : 'Choose your project folder and TransLater will find your locale files automatically.'}
         </p>
 
-        <button
-          className="select-button"
-          onClick={onSelect}
-          disabled={isLoading}
-        >
-          {isLoading ? 'Scanning...' : 'Select Project Folder'}
-        </button>
+        {isFileSystemSupported && (
+          <>
+            <button
+              className="select-button"
+              onClick={onSelect}
+              disabled={isLoading}
+            >
+              {isLoading ? 'Scanning...' : 'Select Project Folder'}
+            </button>
 
-        {!hasExistingProjects && (
-          <div className="info">
-            <h3>Where we look for locale files:</h3>
-            <ul>
-              <li><code>/locales</code></li>
-              <li><code>/i18n</code></li>
-              <li><code>/public/locales</code></li>
-              <li><code>/src/locales</code></li>
-            </ul>
-          </div>
+            {!hasExistingProjects && (
+              <div className="info">
+                <h3>Where we look for locale files:</h3>
+                <ul>
+                  <li><code>/locales</code></li>
+                  <li><code>/i18n</code></li>
+                  <li><code>/public/locales</code></li>
+                  <li><code>/src/locales</code></li>
+                </ul>
+              </div>
+            )}
+
+            <div className="divider">
+              <span>or</span>
+            </div>
+          </>
         )}
 
-        <div className="divider">
-          <span>or</span>
-        </div>
-
         <div className="upload-section">
-          <p className="upload-label">Just have a single JSON file?</p>
+          {isFileSystemSupported && <p className="upload-label">Just have a single JSON file?</p>}
           <button
-            className="upload-button"
+            className={isFileSystemSupported ? "upload-button" : "select-button"}
             onClick={() => fileInputRef.current?.click()}
             disabled={isLoading}
           >
@@ -126,7 +133,13 @@ export function FolderPicker({ onSelect, onFileUpload, isLoading, existingProjec
           </p>
         </div>
 
-        {!hasExistingProjects && (
+        {!isFileSystemSupported && (
+          <p className="mobile-notice">
+            📱 Folder selection requires Chrome/Edge on desktop. File upload works everywhere!
+          </p>
+        )}
+
+        {!hasExistingProjects && isFileSystemSupported && (
           <p className="hint">
             Tip: If your locale files are elsewhere, move them to one of these folders.
           </p>

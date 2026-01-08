@@ -1,5 +1,4 @@
 import { useState, useCallback, useEffect } from 'react'
-import { BrowserWarning } from './components/BrowserWarning'
 import { LandingPage } from './components/LandingPage'
 import { FolderPicker } from './components/FolderPicker'
 import { CompareView } from './components/CompareView'
@@ -166,10 +165,6 @@ function App() {
     return Math.round((translated / baseKeys.length) * 100)
   }
 
-  if (!isSupported) {
-    return <BrowserWarning />
-  }
-
   if (showLanding) {
     return <LandingPage onGetStarted={() => setShowLanding(false)} />
   }
@@ -197,9 +192,6 @@ function App() {
               onDelete={deleteProject}
             />
           )}
-          <a href="https://buymeacoffee.com/sukerokulabs" target="_blank" rel="noopener noreferrer" className="coffee-link">
-            ☕ Buy me a coffee
-          </a>
           <button className="theme-toggle" onClick={toggleTheme} title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}>
             {theme === 'dark' ? '☀️' : '🌙'}
           </button>
@@ -221,6 +213,7 @@ function App() {
             isLoading={isLoading}
             existingProjects={projects}
             onOpenProject={switchProject}
+            isFileSystemSupported={isSupported}
           />
         ) : !activeProject && pendingLocaleFiles && pendingLocaleFiles.length === 0 ? (
           <div className="no-files-message">
