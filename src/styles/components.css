@@ -3460,8 +3460,31 @@
   border-radius: var(--radius-lg);
   width: 100%;
   max-width: 400px;
+  max-height: 90vh;
+  max-height: 90dvh;
+  overflow-y: auto;
   box-shadow: var(--shadow-lg);
   animation: slideUp 0.3s ease;
+}
+
+@media (max-width: 600px) {
+  .project-name-modal {
+    max-height: 80vh;
+    max-height: 80dvh;
+    margin-bottom: auto;
+  }
+
+  .project-name-modal .modal-footer {
+    padding: var(--space-md);
+    position: sticky;
+    bottom: 0;
+    background: var(--bg-secondary);
+  }
+
+  .project-name-modal .btn-create {
+    min-height: 44px;
+    -webkit-tap-highlight-color: transparent;
+  }
 }
 
 .project-name-modal .modal-header {
